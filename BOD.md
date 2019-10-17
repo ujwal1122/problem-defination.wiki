@@ -1,11 +1,10 @@
 |Sl.no|Part name|Material with which the part is made up|Description about part|Quantity required|Fabrication Process if needed|
 |-----|---------|---------------------------------------|----------------------|-----------------|--------------------------------|
 | 1 |DC motor|- |    |  2 | -|
-| 2 |Hollow cylinder|fibre| 6cm D |1|  |
-| 3 |Servo motor| - |  | 1|  |
-| 4 |Metal rods | Metal|tough,high strenth|4|cutting|
-| 5 | IR sensor | - |    | 1 | - |
-| 6 | metal sheets| Acrylic sheet | 17* 17cm | 1 | cutting and bending |
-| 7 | Solid cylinder|Fibre | 5.5cm D| 1 |   | 
-| 8 | Blades | Stainless steel | 16cm | 1 |  -  |
-| 9 | 
+| 2 |Hollow cylinder|fibre| 8cm*6cm |  1 | -   |
+| 3 |Metal rods | Metal|18*1.5|8|cutting|
+| 4 | IR sensor | - |    | 2 | - |
+| 5 | metal sheets| Metal sheet | 17* 17cm*2cm | 1 | cutting and bending |
+| 6 | Solid cylinder|Fibre | 4.5cm D*12cm
+| 7 | Nuts and Bolts | Metal |    | 20  |   - | 
+|8|dc motor holding plate|metal|5*5cm|1||
